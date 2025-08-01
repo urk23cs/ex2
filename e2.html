@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online CV/Resume - Kiruthika S</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f0f8ff;
+        }
+        h1, h2 {
+            text-align: center;
+        }
+        .profile-image {
+            text-align: center;
+        }
+        .profile-image img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 0 8px #888;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid #444;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        ul {
+            padding-left: 20px;
+        }
+
+        /* Stylish Form */
+        form {
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+        form fieldset {
+            border: none;
+        }
+        form legend {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1976d2;
+            margin-bottom: 10px;
+        }
+        form label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+        form input, form textarea, form select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+        form button {
+            margin-top: 20px;
+            padding: 12px;
+            width: 100%;
+            background-color: #1976d2;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+        form button:hover {
+            background-color: #125ea9;
+        }
+    </style>
+</head>
+<body>
+
+<h1><i>Kiruthika S</i></h1>
+<p style="text-align:center;">
+    Email: kiruthikas1723@gmail.com | Phone: +91-6369192058
+</p>
+
+<!-- Profile Image -->
+<div class="profile-image">
+    <img src="C:\Users\mahar\Downloads\pookie.jpg" alt="Profile Photo">
+</div>
+
+<hr>
+
+<!-- Career Objective -->
+<h2>Career Objective</h2>
+<p>
+    To secure a responsible position in the field of Computer Science Engineering, where I
+    can apply my knowledge and problem-solving skills to contribute effectively to organizational
+    growth and personal development.
+</p>
+
+<!-- Education Table -->
+<h2>Education</h2>
+<table>
+<tr>
+    <th>Qualification</th>
+    <th>Institution</th>
+    <th>Year</th>
+</tr>
+<tr>
+    <td>B.Tech Computer Science and Engineering</td>
+    <td>Karunya University</td>
+    <td>2023-2027</td>
+</tr>
+<tr>
+    <td>HSC (12th Grade)</td>
+    <td>Sri Vidhya Manthir Higher Secondary School</td>
+    <td>2021-2023</td>
+</tr>
+</table>
+
+<!-- Skills -->
+<h2>Technical Skills</h2>
+<ul>
+    <li>Programming Languages: C, Java, Python</li>
+    <li>Web Technologies: HTML, CSS, JavaScript</li>
+    <li>Database: MySQL</li>
+    <li>Version Control: Git & GitHub</li>
+    <li>Operating Systems: Windows, Linux</li>
+</ul>
+
+<!-- Projects -->
+<h2>Academic Projects</h2>
+<ul>
+    <li>IoT-enabled Microbial Growth Monitoring System using Arduino Uno</li>
+    <li>Student Management System using Java and MySQL</li>
+    <li>Personal Portfolio Website using HTML and CSS</li>
+</ul>
+
+<!-- Experience -->
+<h2>Internship Experience</h2>
+<p><strong>Intern - Web Development</strong><br>
+CodeSoft Technologies, Chennai (May 2024 – Jun 2024)</p>
+<p>
+    Developed web pages using HTML and CSS for internal admin dashboard. Participated in
+    real-time debugging sessions and Git version control.
+</p>
+
+<!-- GitHub Link -->
+<h2>GitHub Profile</h2>
+<p>
+    Visit: <a href="https://github.com/kiruthika-s" target="_blank">https://github.com/kiruthika-s</a>
+</p>
+
+<!-- Declaration -->
+<h2>Declaration</h2>
+<p>
+    I hereby declare that all the information provided above is true to the best of my knowledge
+    and belief.
+</p>
+
+<!-- Contact Me Form -->
+<h2 style="text-align:center;">Contact Me</h2>
+<form action="/submit_contact.php" method="get">
+    <fieldset>
+        <legend>Send a Message</legend>
+
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname" name="fname" placeholder="Your first name">
+
+        <label for="lname">Last Name:</label>
+        <input type="text" id="lname" name="lname" placeholder="Your last name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="example@mail.com">
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" placeholder="Type your message here..."></textarea>
+
+        <label for="topic">Interested Topic:</label>
+        <select id="topic" name="topic">
+            <option value="ai">Artificial Intelligence</option>
+            <option value="web">Web Development</option>
+            <option value="data">Data Science</option>
+            <option value="cloud">Cloud Computing</option>
+        </select>
+
+        <button type="submit">Submit</button>
+    </fieldset>
+</form>
+
+</body>
+</html>
